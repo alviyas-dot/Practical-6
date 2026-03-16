@@ -1,0 +1,77 @@
+<html>
+<head>
+<title>Scholarship Form</title>
+</head>
+
+<body>
+
+<h2 align="center">Scholarship Form</h2>
+
+<form>
+
+<fieldset>
+<legend>Personal Details</legend>
+
+Name: <input type="text" name="name"><br><br>
+Email: <input type="email" name="email"><br><br>
+Phone: <input type="text" name="phone"><br><br>
+
+Gender:
+<input type="radio" name="gender"> Male
+<input type="radio" name="gender"> Female
+
+</fieldset>
+
+<br>
+
+<fieldset>
+<legend>Academic Details</legend>
+
+Course:
+<select>
+<option>Science</option>
+<option>Commerce</option>
+<option>Arts</option>
+</select>
+
+<br><br>
+
+Year:
+<select>
+<option>First Year</option>
+<option>Second Year</option>
+<option>Third Year</option>
+</select>
+
+<br><br>
+
+Marks: <input type="text">
+
+</fieldset>
+
+<br>
+
+<fieldset>
+<legend>Other Details</legend>
+
+Hobbies:
+<input type="checkbox"> Reading
+<input type="checkbox"> Sports
+<input type="checkbox"> Music
+
+<br><br>
+
+Address:<br>
+<textarea rows="4" cols="30"></textarea>
+
+</fieldset>
+
+<br>
+
+<input type="submit" value="Submit">
+<input type="reset" value="Reset">
+
+</form>
+
+</body>
+</html>
